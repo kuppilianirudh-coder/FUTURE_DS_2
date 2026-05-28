@@ -1,0 +1,6 @@
+{
+  "name": "Customer Retention & Churn Analysis",
+  "description": "An interactive Customer Retention & Churn Analytics dashboard featuring monthly cohort heatmaps, predictive ML risk simulators, and tactical ROI calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
